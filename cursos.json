@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "titulo": "Introducción a HTML",
+    "nivel": "Básico",
+    "duracion": "4 horas",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "titulo": "CSS para principiantes",
+    "nivel": "Básico",
+    "duracion": "6 horas",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "titulo": "JavaScript desde cero",
+    "nivel": "Intermedio",
+    "duracion": "10 horas",
+    "activo": false
+  }
+]
